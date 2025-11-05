@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+   <meta charset="UTF-8">
+   <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   <title>CYBER * LOCKER</title>
+   <link rel="stylesheet" href="style.css">
+</head>
+<body>
+   <header>
+       <h3>Browse</h3>
+       <h1 id="logo">CYBER <span class="pinkclr">*</span> LOCKER</h1>
+       <h3>Sites</h3>
+   </header>
+   <main>
+       <div class="carousel">
+           <h3>Featured</h3>
+           <div class="carousel-container" id="carousel">
+               <button class="carousel-arrow left" id="prevBtn">&#8592;</button>
+               <div class="carousel-track" id="carouselTrack">
+                 <a href="https://www.cyberdog.net/" class="carousel-item"><img src="https://www.cyberdog.net/cdn/shop/files/PULSARFESTIVALFLARES-2.png?v=1730993301&width=540" alt="Cyberdog"></a>
+                 <a href="https://www.machine56.com/" class="carousel-item"><img src="https://assets.bigcartel.com/theme_images/144055092/TYPE6+-+WEBSITE+BANNER.png?auto=format&fit=max&w=2100" alt="Image 2"></a>
+                 <a href="https://riotdivision.tech" class="carousel-item"><img src="https://riotdivision.tech/cdn/shop/files/28._05_site_big.jpg?v=1748427564&width=2500" alt="Image 3"></a>
+               </div>
+               <button class="carousel-arrow right" id="nextBtn">&#8594;</button>
+             </div>
+            
+             <script>
+               (function () {
+                 const track = document.getElementById('carouselTrack');
+                 const prevBtn = document.getElementById('prevBtn');
+                 const nextBtn = document.getElementById('nextBtn');
+                 const items = track.children;
+                 const totalItems = items.length;
+                 let currentIndex = 0;
+            
+                 function updateCarousel() {
+                   const width = items[0].getBoundingClientRect().width;
+                   track.style.transform = `translateX(-${currentIndex * width}px)`;
+                 }
+            
+                 nextBtn.addEventListener('click', () => {
+                   currentIndex = (currentIndex + 1) % totalItems;
+                   updateCarousel();
+                 });
+            
+                 prevBtn.addEventListener('click', () => {
+                   currentIndex = (currentIndex - 1 + totalItems) % totalItems;
+                   updateCarousel();
+                 });
+            
+                 window.addEventListener('resize', updateCarousel);
+               })();
+             </script>
+       </div>
+       <hr>
+       <h3>Latest Finds</h3>
+       <div class="catalogue-body">
+            <div class="catalogue-container">
+                <a href="#"><img src="https://assets.bigcartel.com/product_images/392252541/01.png?auto=format&fit=max&w=280" alt="Black B-Type Tech Jacket With Hood"></a>
+            </div>
+            <div class="catalogue-container">
+                <a href="#"><img src="https://www.cyberdog.net/cdn/shop/products/OversizeCodeJogger3.jpg?v=1713524880&width=360" alt="Black Oversize Code Jogger"></a>
+            </div>
+            <div class="catalogue-container">
+                <a href="#"><img src="https://assets.bigcartel.com/product_images/384310605/01.png?auto=format&fit=max&w=280" alt="Red B-Type Tech Jacket Withouy Hood"></a>
+            </div>
+            <div class="catalogue-container">
+                <a href="#"><img src="https://www.cyberdog.net/cdn/shop/files/PROTONBOMBERJACKETUVFLUOORANGE-2.png?v=1731589301&width=540" alt="Bomber Orange UV Jacket"></a>
+            </div>
+            <div class="catalogue-container">
+                <a href="#"><img src="https://riotdivision.tech/cdn/shop/files/knight1.jpg?v=1751925934&width=550" alt="Riot Division Black T-Shirt"></a>
+            </div>
+            <div class="catalogue-container">
+                <a href="#"><img src="https://www.cyberdog.net/cdn/shop/products/LED_20Zip_20Red_201.jpeg?v=1631179839&width=360" alt="LED Zipper, Multiple Colour Options"></a>
+            </div>
+       </div>
+       <br>
+       <br>
+       <hr>
+   </main>
+   <footer>
+    <h3>&copy;Curtis Botting. All rights reserved.</h3>
+    <h4>All images, links and names associated with their respective brands belong to said brand and retain all of their right to their property.</h4>
+   </footer>
+</body>
+</html>
